@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: #1F2937;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+}
+nav img {
+  padding-left: 5%;
+}
+nav button {
+  margin-right: 10%;
+  width: 5%;
+  height: 4vh;
+  margin-top: 25px;
+  border-radius: 10px;
+  background-color: #F97415;
+  border: #1F2937;
+}
+
+main {
+  display: flex;
+  background-color: #F97415;
+  height: 100vh;
+}
+main h1 {
+  background-color: aqua;
+  height: 30vh;
+}
+main p {
+  display: flex;
+  background-color: bisque;
+  justify-content: center;
+}
+main img {
+  width: 70%;
+  height: 50%;
+}/*# sourceMappingURL=style.css.map */
